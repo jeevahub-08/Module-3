@@ -12,9 +12,27 @@ To write a Python program to check whether the string `"google"` is a **palindro
 4. Execute the program.
 
 ## 🧾 Program
+```
+def remove(string):
+    n = int(input("Enter the index to remove: "))
+    a = ""
+    for i in range(len(string)):
+        if i != n:
+            a += string[i]
+    return a
 
-Add code here
+
+text = input("Enter a string: ")
+result = remove(text)
+print("Modified string:", result)
+```
+
 
 ## Output
-
+```
+Enter a string: Python
+Enter the index to remove: 2
+Modified string: Pyhon
+```
 ## Result
+Thus, the Python program to accept a string and remove the character at the nth index was executed successfully and the output was verified.
