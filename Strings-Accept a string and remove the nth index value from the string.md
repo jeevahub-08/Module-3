@@ -15,8 +15,18 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
-Add Code Here
+```text = "google"
+reversed_text = text[::-1]
+
+if text == reversed_text:
+    print(f'"{text}" is a palindrome')
+else:
+    print(f'"{text}" is not a palindrome')
+```
 
 ## Output
-
+```
+"google" is not a palindrome
+```
 ## Result
+Thus, the Python program to check whether the string "google" is a palindrome using slicing was executed successfully and the output was verified.
